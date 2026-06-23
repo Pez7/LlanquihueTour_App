@@ -1,0 +1,9 @@
+CLIENTE;Judith Nuñez;13254856-K;956625412;30;Calle Larga;Frutillar;Los Lagos;4475;Trekking por el volcán
+CLIENTE;Carlos Soto;18623001-5;912345678;25;Av. Angamos;Puerto Montt;Los Lagos;1200;Paseo en lancha
+CLIENTE;Valentina Mora;17658445-3;934567890;35;Los Boldos;Puerto Varas;Los Lagos;890;Degustación de quesos
+CLIENTE;Roberto Fuentes;16789012-6;923456789;42;Calle del Lago;Llanquihue;Los Lagos;345;City tour
+CLIENTE;Ana Castillo;14567890-K;945678901;28;Los Pinos;Osorno;Los Lagos;678;Pesca deportiva
+EMPLEADO;Eladio Beltrán;12345679-0;935623569;20;Martin Henriquez;Osorno;Los Lagos;1800;Vendedor
+EMPLEADO;Berta Cifuentes;15688655-0;965214785;23;Los Quesos;Puerto Montt;Los Lagos;2256;Recepcionista
+EMPLEADO;Jorge Mansilla;11234567-8;978901234;45;Av. Principal;Puerto Varas;Los Lagos;567;Guía turístico
+EMPLEADO;Marcela Vidal;13456789-1;956789012;31;Los Aromos;Frutillar;Los Lagos;234;Coordinadora
