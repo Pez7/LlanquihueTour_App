@@ -54,7 +54,7 @@ EMPLEADO;Eladio Beltrán;12345679-0;935623569;20;Martin Henriquez;Osorno;Los Lag
 Clona el repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/Pez7/RegistroLlanquihueTour.git
+git clone https://github.com/Pez7/LlanquihueTour_App.git
 
 
 Ejecuta el programa desde la raíz del proyecto:
@@ -65,4 +65,4 @@ java -jar .\target\LlanquihueTour_App-1.0-SNAPSHOT.jar
 
 > ⚠️ Importante: ejecutar siempre desde la raíz del proyecto para que el archivo `resource/data.txt` sea encontrado correctamente.
 
-Repositorio GitHub: https://github.com/Pez7/RegistroLlanquihueTour
+Repositorio GitHub: https://github.com/Pez7/LlanquihueTour_App
